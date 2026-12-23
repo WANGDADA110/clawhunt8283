@@ -1,0 +1,6 @@
+PASS 6700 分
+PASS 6800 分
+PASS 13600 分
+PASS 超库存保留并拦截
+PASS 减量放行
+PASS 确认
